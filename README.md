@@ -107,9 +107,9 @@ production.
 ## Deploy
 
 `npm run build:vercel` builds the site and bundles the API with esbuild into
-`.vercel/output` (Vercel's Build Output API). On Vercel, set the project's
-**root directory to `nook`**, the framework to "Other", the install command to
-`npm ci` and the build command to `npm run build:vercel`. Connect a private Blob
+`.vercel/output` (Vercel's Build Output API). On Vercel, import this
+repository with the framework set to "Other", the install command `npm ci` and
+the build command `npm run build:vercel`. Connect a private Blob
 store and add `REPORT_SALT` to keep busyness reports between requests.
 
 ## Data sources
